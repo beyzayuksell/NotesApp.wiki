@@ -1,4 +1,4 @@
-# Note Application's Images
+# Notes Application's Images
 
 ### Main Page Screen
 ![](https://github.com/beyzayuksell/NotesApp/blob/master/ImagesForNotesApp/MainPage_NotesApp.jpg)
