@@ -1,5 +1,8 @@
 # Notes Application's Images
 
+### Phone Screen
+![](https://github.com/beyzayuksell/NotesApp/blob/master/ImagesForNotesApp/ViewWithPhone.JPG)
+
 ### Main Page Screen
 ![](https://github.com/beyzayuksell/NotesApp/blob/master/ImagesForNotesApp/MainPage_NotesApp.jpg)
 
@@ -14,3 +17,5 @@
 
 ### View On Phone
 ![](https://github.com/beyzayuksell/NotesApp/blob/master/ImagesForNotesApp/ViewOnPhone.jpg)
+
+
